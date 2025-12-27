@@ -1,0 +1,37 @@
+.section{
+    padding: 9.6rem ;
+    background-color: #f8f7f1;
+    
+}
+.title{
+    font-size: 5.2rem;
+    text-align: start;
+    line-height: 1.2;
+    margin-bottom: 3.2rem;
+}
+
+.text{
+    font-size: 1.6rem;
+    line-height: 1.5;
+    letter-spacing: 0.5px;
+    margin-bottom: 3.2rem;
+}
+
+.herogrid{
+    display:  grid;
+    grid-template-columns: repeat(2, 1fr);
+    align-items: center;
+    gap: 9.6rem;
+}
+
+.imgbox{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10rem;
+}
+
+.img{
+    width: 100%;
+    
+}
