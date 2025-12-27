@@ -1,21 +1,27 @@
 .section{
-    padding: 9.6rem ;
+    padding: 0 9.6rem ;
     background-color: #f8f7f1;
     
 }
 .title{
     font-size: 5.2rem;
     text-align: start;
+    font-weight: 400;
     line-height: 1.2;
     margin-bottom: 3.2rem;
+}
+
+.bold{
+    font-weight: 600;
 }
 
 .text{
     font-size: 1.6rem;
     line-height: 1.5;
-    letter-spacing: 0.5px;
-    margin-bottom: 3.2rem;
+    letter-spacing: 0.75px;
+    margin-bottom: 5.2rem;
 }
+
 
 .herogrid{
     display:  grid;
@@ -25,13 +31,18 @@
 }
 
 .imgbox{
-    display: flex;
-    justify-content: center;
+    display: grid;
     align-items: center;
+    gap: 5rem;
     padding: 10rem;
 }
 
 .img{
-    width: 100%;
-    
+    width: 100%
 }
+
+/* main{
+    margin: 0;
+    padding: 0;
+} */
+

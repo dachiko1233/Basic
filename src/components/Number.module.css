@@ -1,0 +1,19 @@
+.num{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 3rem;
+    text-align: center;
+}
+
+.num div span{
+    
+    font-weight: 600;
+    font-size: 1.8rem;
+}
+
+.num div p{
+    font-size: 1.6rem;
+    font-weight:    400;
+    letter-spacing: 0.75px;
+}

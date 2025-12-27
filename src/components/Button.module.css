@@ -1,0 +1,43 @@
+.con{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+
+.btn{
+    font-size: 1.8rem;
+    font-weight: 500;
+    padding: 1.6rem 3.2rem;
+    background-color: #badeab;
+    color: #444;
+    text-decoration: none;
+    border-radius: 20px;
+    letter-spacing: 0.75px;
+    margin: 0;
+}
+
+.text{
+    font-size: 1.6rem;
+    font-weight: 200;
+    letter-spacing: 0.75px;
+}
+
+.icon{
+    position: absolute;
+    background: linear-gradient(to bottom left, #bae7dd, #b0e1b9 );
+    width: 2rem;
+    height: 2rem;
+    padding: 0.5rem;
+    border-radius: 50%;
+}
+
+.icons{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    right: 5%;
+    bottom: 21%;
+}

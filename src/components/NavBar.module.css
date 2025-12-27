@@ -1,0 +1,47 @@
+.nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem;
+    background-color: #f8f7f1;
+    
+}
+
+.nav ul{
+    display: flex;
+    list-style: none;
+    gap: 4rem
+}
+
+.nav li{
+    font-size: 1.6rem;
+}
+
+.navlink:link,.navlink:visited{
+    text-decoration: none;
+    font-weight: 500;
+    color: #444;
+}
+
+
+.navlink:hover, .navlink:active{
+    color: #000;
+    text-decoration: underline;
+}
+
+.btn:link, .btn:active{
+    background-color: #badeab;
+    font-size: 1.8rem;
+    color: #444;
+    text-decoration: none;
+    border: 1px solid #badeab;
+    padding: 1.2rem 3.6rem;
+    border-radius: 2rem;
+    transition: all 0.3s;
+}
+
+.btn:hover, .btn:active{
+    background-color: #fff;
+    color: #badeab;
+    
+}
