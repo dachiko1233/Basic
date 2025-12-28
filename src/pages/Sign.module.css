@@ -1,0 +1,101 @@
+.sec {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.con {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 6rem;
+  max-width: 120rem;
+  width: 100%;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.title {
+  color: #444;
+  font-size: 3.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.subtitle {
+  font-size: 1.4rem;
+  color: #888;
+  margin-bottom: 3.2rem;
+}
+
+form {
+  width: 100%;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.8rem;
+  font-size: 1.4rem;
+  color: #444;
+}
+
+input {
+  width: 100%;
+  height: 4.8rem;
+  border-radius: 1.2rem;
+  border: 1px solid #ccc;
+  padding: 0 1.4rem;
+  font-size: 1.6rem;
+  margin-bottom: 2rem;
+}
+
+.pass {
+  position: relative;
+}
+
+.passw {
+  padding-right: 4.5rem;
+}
+
+.eyebtn {
+  position: absolute;
+  right: 1.2rem;
+  top: 55%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.icon {
+  font-size: 2.2rem;
+  color: #666;
+}
+
+.rem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.check {
+  display: flex;
+  align-items: center;
+ text-align: center;
+  gap: 0.6rem;
+}
+
+
+.check input {
+  width: 1.8rem;
+  height: 1.8rem;
+}
