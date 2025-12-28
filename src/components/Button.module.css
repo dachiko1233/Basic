@@ -23,14 +23,6 @@
     letter-spacing: 0.75px;
 }
 
-.icon{
-    position: absolute;
-    background: linear-gradient(to bottom left, #bae7dd, #b0e1b9 );
-    width: 2rem;
-    height: 2rem;
-    padding: 0.5rem;
-    border-radius: 50%;
-}
 
 .icons{
     position: relative;
@@ -38,6 +30,16 @@
     justify-content: center;
     align-items: center;
     gap: 2rem;
+
+}
+
+.icon{
+    position: absolute;
+    background: linear-gradient(to bottom left, #bae7dd, #b0e1b9 );
+    width: 2rem;
+    height: 2rem;
+    padding: 0.5rem;
+    border-radius: 50%;
     right: 5%;
     bottom: 21%;
 }

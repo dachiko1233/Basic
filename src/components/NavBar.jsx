@@ -34,7 +34,7 @@ export default function NavBar() {
       </nav>
 
       <NavLink className={Styles.btn} to="/">
-        Sing up
+        Sign in
       </NavLink>
     </header>
   );

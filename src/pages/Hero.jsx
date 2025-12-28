@@ -15,15 +15,15 @@ export default function Hero() {
           <div className={Styles.textbox}>
             <h1 className={Styles.title}>
               <span className={Styles.bold}>Building Bridges</span> <br />
-              Between You And <br /> Costomers
+              Between You And <br /> Customers
             </h1>
 
             <p className={Styles.text}>
-              Biusiness ideos at the price. Challeng evrything. keeping <br />
+              Business ideas at the price. Challenge evrything. keeping <br />
               advertising standards high. Reserch based advetising for the bulls
             </p>
 
-            <Button />
+            <Button name="Get Started" />
           </div>
           <div className={Styles.imgbox}>
             <img className={Styles.img} src={image} alt="office" />
@@ -32,8 +32,8 @@ export default function Hero() {
               <Number />
             </div>
           </div>
-          <Item />
         </div>
+        <Item />
       </section>
     </main>
   );
